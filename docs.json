@@ -2,6 +2,16 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "DekaSign",
+  "redirects": [
+    {
+      "source": "/api-reference/documents/create-one-hour-hosted-editor-session",
+      "destination": "/api-reference/documents/create-hosted-editor-session"
+    },
+    {
+      "source": "/en/api-reference/documents/create-one-hour-hosted-editor-session",
+      "destination": "/en/api-reference/documents/create-hosted-editor-session"
+    }
+  ],
   "colors": {
     "primary": "#1463FF",
     "light": "#4B88FF",
